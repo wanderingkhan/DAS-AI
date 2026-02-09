@@ -1,0 +1,8 @@
+{
+  "name": "Digital Ai Socials",
+  "description": "A 30-day AI-powered social media content strategist and generator using Glassmorphism design.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
